@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KnowledgeOS support</title>
+<meta name="description" content="KnowledgeOS support">
+<link rel="icon" type="image/png" href="assets/logo-48.png">
+<style>
+:root { --gold: #cd9101; --green: #1b5147; --ink: #163d3a; --muted: #4a6360; --canvas: #f6f5f0; --line: #d9e2df; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.55; }
+header.top { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; border-bottom: 1px solid var(--line); }
+header.top img { height: 44px; }
+header.top nav a { margin-left: 18px; color: var(--green); text-decoration: none; font-weight: 600; }
+main { max-width: 980px; margin: 0 auto; padding: 24px; }
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; padding: 24px 0 8px; }
+.hero h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+.hero p.lead { font-size: 18px; color: var(--muted); }
+.hero img { width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+.cta { display: inline-block; background: var(--green); color: #fff; padding: 10px 18px; border-radius: 6px; text-decoration: none; font-weight: 600; margin-right: 10px; }
+.cta.alt { background: #fff; color: var(--green); border: 1px solid var(--green); }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 24px 0; }
+.features div { background: var(--canvas); border-radius: 8px; padding: 16px 18px; }
+.features h3 { margin: 0 0 6px; font-size: 16px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.shots figure { margin: 0; } .shots img { width: 100%; border: 1px solid var(--line); border-radius: 6px; }
+.shots figcaption { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.note { border-left: 4px solid var(--gold); background: var(--canvas); padding: 10px 14px; margin: 18px 0; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; } td, th { border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; text-align: left; }
+footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 18px 24px; font-size: 13px; color: var(--muted); }
+footer a { color: var(--green); margin-right: 14px; }
+.placeholder { background: #fff3c4; padding: 0 4px; border-radius: 3px; }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="index.html"><img src="assets/wordmark.png" alt="Ehan KHub — KnowledgeOS"></a>
+  <nav><a href="index.html">Product</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Licence terms</a></nav>
+</header>
+<main>
+<h1>KnowledgeOS support</h1>
+<h2>Getting help inside the app</h2>
+<ul>
+<li>Press the question mark (Help) in the top right of any KnowledgeOS list or form: the guide opens at the topic for
+  that page. On the Knowledge Explorer, Candidate review and Access pages, use the ? in the page heading.</li>
+<li>If a page refuses an action, the message in red says why. Most refusals are your access level or the
+  independence rule (you cannot review knowledge you submitted or will own); both are explained in the guide.</li>
+<li>Your organisation's own support contact is shown at the top of the guide; it is the first place to ask.</li>
+</ul>
+<h2>Documentation</h2>
+<ul>
+<li>KnowledgeOS getting started (installation and first-day guide for administrators) — PDF on the listing</li>
+<li>KnowledgeOS user guide — PDF on the listing, also available inside the app</li>
+</ul>
+<h2>Contacting Ehan Tech</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Email</td>
+<td>info@ehan.tech</td>
+</tr>
+<tr>
+<td>Hours</td>
+<td>Monday to Friday, 9:00–17:00 Australian Eastern Time, excluding NSW public holidays</td>
+</tr>
+<tr>
+<td>Response</td>
+<td>We acknowledge within one business day and aim to resolve installation and access issues within two business days</td>
+</tr>
+<tr>
+<td>Please include</td>
+<td>Your organisation, the environment region, the KnowledgeOS version (the KnowledgeOS solution version shown under Solutions in make.powerapps.com), what you did, what you expected and what happened; a screenshot helps</td>
+</tr>
+</tbody>
+</table>
+<p>Ehan Tech never asks for your password or for access to your environment by email. If access is needed to
+resolve a problem, it is requested in writing with the purpose and the period, and you grant and remove it
+yourself.</p>
+<h2>Licensing and installation questions</h2>
+<p>KnowledgeOS runs on Microsoft Power Apps licences that you buy from Microsoft; Ehan Tech can advise which licence
+fits your users. Installation help, pilots and configuration workshops are arranged through the <em>Contact me</em>
+button on the AppSource listing or the email above.</p>
+<h2>Service status</h2>
+<p>KnowledgeOS runs entirely in your Microsoft Dataverse environment. Platform availability is published by
+Microsoft on the Microsoft 365 service health page in your admin centre.</p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy policy</a><a href="terms.html">Licence terms</a><a href="support.html">Support</a>
+  <span>© 2026 Ehan Tech Pty Ltd (ABN 75 644 340 901), Wahroonga NSW, Australia. KnowledgeOS runs in your own Microsoft Dataverse environment.</span>
+</footer>
+</body>
+</html>

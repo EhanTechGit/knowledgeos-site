@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KnowledgeOS — knowledge management for Microsoft Dataverse</title>
+<meta name="description" content="Discover, review and register the knowledge your organisation depends on, inside your own Dataverse.">
+<link rel="icon" type="image/png" href="assets/logo-48.png">
+<style>
+:root { --gold: #cd9101; --green: #1b5147; --ink: #163d3a; --muted: #4a6360; --canvas: #f6f5f0; --line: #d9e2df; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.55; }
+header.top { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; border-bottom: 1px solid var(--line); }
+header.top img { height: 44px; }
+header.top nav a { margin-left: 18px; color: var(--green); text-decoration: none; font-weight: 600; }
+main { max-width: 980px; margin: 0 auto; padding: 24px; }
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; padding: 24px 0 8px; }
+.hero h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+.hero p.lead { font-size: 18px; color: var(--muted); }
+.hero img { width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+.cta { display: inline-block; background: var(--green); color: #fff; padding: 10px 18px; border-radius: 6px; text-decoration: none; font-weight: 600; margin-right: 10px; }
+.cta.alt { background: #fff; color: var(--green); border: 1px solid var(--green); }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 24px 0; }
+.features div { background: var(--canvas); border-radius: 8px; padding: 16px 18px; }
+.features h3 { margin: 0 0 6px; font-size: 16px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.shots figure { margin: 0; } .shots img { width: 100%; border: 1px solid var(--line); border-radius: 6px; }
+.shots figcaption { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.note { border-left: 4px solid var(--gold); background: var(--canvas); padding: 10px 14px; margin: 18px 0; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; } td, th { border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; text-align: left; }
+footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 18px 24px; font-size: 13px; color: var(--muted); }
+footer a { color: var(--green); margin-right: 14px; }
+.placeholder { background: #fff3c4; padding: 0 4px; border-radius: 3px; }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="index.html"><img src="assets/wordmark.png" alt="Ehan KHub — KnowledgeOS"></a>
+  <nav><a href="index.html">Product</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Licence terms</a></nav>
+</header>
+<main>
+
+<section class="hero">
+  <div>
+    <h1>Keep the knowledge your organisation depends on.</h1>
+    <p class="lead">KnowledgeOS records what knowledge each function or contract needs, how adequate it is today, the actions that close the gaps, and the approved knowledge itself — in a register with a named owner and a review date. Everything lives in Microsoft Dataverse inside your own Microsoft 365 tenant.</p>
+    <p><span class="cta" style="background:#8aa39f">Coming to Microsoft AppSource</span><a class="cta alt" href="mailto:info@ehan.tech">Ask for a walkthrough</a></p>
+  </div>
+  <img src="assets/screenshot-1-home.png" alt="Knowledge management, requirements and administration in one model-driven app">
+</section>
+
+<section class="features">
+  <div><h3>Knowledge Explorer and discovery campaigns</h3><p>Run a structured round of questions for a mobilisation, handover, retirement or incident. Responses arrive as evidence from a known, signed-in source; the Explorer picks out the statements worth keeping and prepares them as candidates.</p></div>
+  <div><h3>Independent review</h3><p>A candidate becomes approved knowledge only when a reviewer who neither submitted it nor will own it records the decision: approve and register, request further evidence, or reject — each with a note and an audit entry.</p></div>
+  <div><h3>The Knowledge Register</h3><p>Approved knowledge with an owner, a next review date, its source reference and its full history. Entries are created by the review action, never by hand.</p></div>
+  <div><h3>Requirements and gap actions</h3><p>Record the knowledge each function, contract or domain needs, rate how adequate it is, assess criticality, and raise numbered actions that are completed and verified before the gap is closed.</p></div>
+  <div><h3>Access administration</h3><p>Administrators give each person one of seven levels from a single page. Levels are applied as Dataverse security roles within a minute, nobody can set their own level, and every assignment is kept as an access-review record.</p></div>
+  <div><h3>Your branding and in-app help</h3><p>Show your organisation's name and logo in the app and the printed guide, set your support contact, and give users context-sensitive help from every page.</p></div>
+</section>
+
+<h2>In the app</h2>
+<section class="shots">
+<figure><img src="assets/screenshot-1-home.png" alt="Knowledge management, requirements and administration in one model-driven app"><figcaption>Knowledge management, requirements and administration in one model-driven app</figcaption></figure>
+<figure><img src="assets/screenshot-2-explorer.png" alt="Run a discovery campaign and turn responses into knowledge candidates"><figcaption>Run a discovery campaign and turn responses into knowledge candidates</figcaption></figure>
+<figure><img src="assets/screenshot-3-review.png" alt="Independent review: approve, request evidence or reject before anything reaches the Register"><figcaption>Independent review: approve, request evidence or reject before anything reaches the Register</figcaption></figure>
+<figure><img src="assets/screenshot-4-requirements.png" alt="Knowledge requirements with adequacy, criticality and gap actions"><figcaption>Knowledge requirements with adequacy, criticality and gap actions</figcaption></figure>
+<figure><img src="assets/screenshot-5-access.png" alt="Administrators set one of seven access levels per person, with a full history"><figcaption>Administrators set one of seven access levels per person, with a full history</figcaption></figure>
+</section>
+
+<h2>Built for organisations where experience is the asset</h2>
+<p>Facilities and asset management contractors, infrastructure and utilities service providers, and government operations teams that mobilise contracts, hand over sites and lose long-serving staff. KnowledgeOS supports the knowledge management practices described in ISO 30401 — requirements, capture, validation, retention, review and continual improvement — with evidence kept in the audit trail. It is an implementation aid, not a certification.</p>
+
+<h2>How it is delivered</h2>
+<p>KnowledgeOS is a managed solution with a model-driven app, tables, security roles and server-side rules. It installs in minutes into any Power Platform environment with a Dataverse database. Users need a Power Apps licence (or a Dynamics 365 licence that includes model-driven apps). No connectors, external services or service accounts are used, and no data is sent to Ehan Tech.</p>
+
+<h2>Documentation</h2>
+<ul>
+<li><a href="assets/KnowledgeOS getting started.pdf">KnowledgeOS getting started</a> (PDF)</li>
+<li><a href="assets/KnowledgeOS user guide.pdf">KnowledgeOS user guide</a> (PDF)</li>
+<li>Help inside the app: press the question mark on any page.</li>
+</ul>
+<div class="note">Need help or a pilot in your sandbox environment? See <a href="support.html">Support</a>.</div>
+
+</main>
+<footer>
+  <a href="privacy.html">Privacy policy</a><a href="terms.html">Licence terms</a><a href="support.html">Support</a>
+  <span>© 2026 Ehan Tech Pty Ltd (ABN 75 644 340 901), Wahroonga NSW, Australia. KnowledgeOS runs in your own Microsoft Dataverse environment.</span>
+</footer>
+</body>
+</html>
